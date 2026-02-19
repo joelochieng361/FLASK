@@ -24,9 +24,8 @@ def calculator():
     if request.method == "POST":
         number1 = request.form["number1"]
         number2 = request.form["number2"]
-        sum = int(number1 )+ int(number2)
-
-        return jsonify({"The answer is ": sum})
+        sum = int(number1)+int(number2)
+        return jsonify({"The answer is":sum})
 
 # create a route that is able to calculate the simple interest given the pricipal as 20000, rate as 7% and time as 8 years.
 
